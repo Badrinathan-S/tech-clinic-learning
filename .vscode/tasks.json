@@ -1,0 +1,108 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile all modules",
+      "type": "process",
+      "command": "./mvnw",
+      "args": [
+        "compile"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/d",
+          "/c",
+          "mvnw.cmd",
+          "compile"
+        ]
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Compile DSA module",
+      "type": "process",
+      "command": "./mvnw",
+      "args": [
+        "-pl",
+        "dsa",
+        "compile"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/d",
+          "/c",
+          "mvnw.cmd",
+          "-pl",
+          "dsa",
+          "compile"
+        ]
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Compile LLD module",
+      "type": "process",
+      "command": "./mvnw",
+      "args": [
+        "-pl",
+        "lld",
+        "compile"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/d",
+          "/c",
+          "mvnw.cmd",
+          "-pl",
+          "lld",
+          "compile"
+        ]
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Compile HLD module",
+      "type": "process",
+      "command": "./mvnw",
+      "args": [
+        "-pl",
+        "hld",
+        "compile"
+      ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": [
+          "/d",
+          "/c",
+          "mvnw.cmd",
+          "-pl",
+          "hld",
+          "compile"
+        ]
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

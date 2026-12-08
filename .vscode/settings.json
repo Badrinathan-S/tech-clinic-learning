@@ -1,0 +1,12 @@
+{
+  "files.encoding": "utf8",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.import.maven.enabled": true,
+  "maven.executable.preferMavenWrapper": true,
+  "mermaidChart.markdownPreview.enabled": false,
+  "java.format.enabled": true,
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.tabSize": 4
+  }
+}

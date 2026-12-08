@@ -55,6 +55,20 @@ Open the repository root and wait for Maven import. In `EnvironmentDemo.java`, u
 
 If Run and Debug are missing, confirm extension activation and project import, then use **Java: Configure Java Runtime**. If Maven downloads fail, check access to Maven Central or use your approved mirror. If a Unix checkout gives a permission error, run `chmod +x mvnw` and check its Git executable bit before publishing.
 
+### Run the Two Sum demo
+
+The VS Code Extension Pack for Java (`vscjava.vscode-java-pack`) was installed locally. It includes Language Support for Java by Red Hat and Debugger for Java, which provide Java project support and the **Run | Debug** controls above `main`. Java 21 was already available.
+
+Open the repository root in VS Code. If the controls are missing after installation, run **Developer: Reload Window** from the Command Palette and wait for Java project import. Open [LC1TwoSum.java](dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1TwoSum.java) and select **Run** above `main`.
+
+You can also run the demo directly from the repository root with Java 21:
+
+```text
+java dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1TwoSum.java
+```
+
+The demo prints three sample cases and reports that `twoSum` is unfinished.
+
 ## Google Sheets tracking
 
 Read or update the existing tracker through the ignored `.local/tracker.md` link. On `END SESSION`, use the following fields for relevant tabs and prepare manual entries if access is unavailable.

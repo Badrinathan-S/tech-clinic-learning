@@ -96,3 +96,5 @@ TechClinic is the primary reference. The public home page did not expose a verif
 | HLD | Final HLD mock | Personal baseline | [TechClinic home](https://www.techclinic.io/home) | Official alignment unverified | 30 |
 
 [Week 1](learning/weeks/week-01.md) links individual practice problems.
+
+Two Sum is supplemental arrays practice requested by the learner. The Java 21 scaffold demo was run with three examples. TechClinic alignment is unverified.

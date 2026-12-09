@@ -10,7 +10,7 @@ public final class LC1TwoSum {
      * Exactly one pair exists, and the indices may be returned in either order.
      */
     public int[] twoSum(int[] nums, int target) {
-         Map<Integer, Integer> seen = new HashMap<>();
+        Map<Integer, Integer> seen = new HashMap<>();
         for (int i = 0; i < nums.length; i++) {
             int complement = target - nums[i];
             if (seen.containsKey(complement)) {

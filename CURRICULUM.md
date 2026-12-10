@@ -97,4 +97,6 @@ TechClinic is the primary reference. The public home page did not expose a verif
 
 [Week 1](learning/weeks/week-01.md) links individual practice problems.
 
+[Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) is Week 1 arrays practice. The problem statement and constraints were verified against LeetCode. TechClinic alignment is unverified.
+
 Two Sum is supplemental arrays practice requested by the learner. The Java 21 scaffold demo was run with three examples. TechClinic alignment is unverified.

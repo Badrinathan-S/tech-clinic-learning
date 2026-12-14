@@ -33,3 +33,12 @@ Revisit a difficult example from memory the next day and again several days late
 ## Workplace application
 
 Sketch a sanitized ticket endpoint. Trace one success and one notification failure, identify which changes affect ticket management and notifications, and propose how to measure failure rates and response latency.
+
+## Session notes
+
+### 14 December 2026
+
+- **Two Sum recall.** Look up the complement before inserting the current index. With `[3, 3]` and target `6`, this prevents pairing index 0 with itself. The map takes O(n) space and the scan takes O(n) time on average.
+- **[LC 1920](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1920BuildArrayFromPermutation.java).** Practiced indirect indexing with `nums[nums[i]]`. Built a new array in one pass, then tried an in-place version. Decoding too early lost values needed later. Moving decoding to a second pass fixed that issue. Both methods passed the three Java 21 examples.
+- **Single Responsibility Principle.** Group behaviors that change for the same reason. Token creation and expiry belong together. Email wording changes independently. Applied the same reasoning to invoice calculations and PDF layout. Discussed how to report a saved ticket when its confirmation email fails.
+- **Next session.** Trace `[1, 3, 0, 2]` and fix the in-place case where an encoded value equals the array length. Expect `[3, 2, 1, 0]`. Recall SRP from memory, sketch the ticket service refactor and try LC 1672.

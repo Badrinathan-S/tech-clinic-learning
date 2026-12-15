@@ -48,4 +48,5 @@ Sketch a sanitized ticket endpoint. Trace one success and one notification failu
 - **Recall and LC 1920.** Explained why Two Sum checks before inserting. Fixed the in-place boundary bug with modulo. All three demos and the extra case `[1, 3, 0, 2]` passed.
 - **LC 1672 and LC 485.** Reset wealth for each customer, but keep a streak across iterations until a zero appears. Checking the streak instead of the input kept it at zero. After correction both exercises passed all five examples each. Both use constant extra space.
 - **Single Responsibility Principle.** Sketched the ticket service verbally. It coordinates persistence, email formatting and delivery. A failed optional email leaves the saved ticket intact. Briefly explored queues, the transactional outbox and duplicate delivery.
-- **Next recall.** On 16 December trace the modulo boundary, row totals and a final streak from memory. Try LC 1295 next. Revisit Two Sum and independent reasons for change on 18 December.
+- **Next session.** 16 Dec (90 min) — Recall modulo, row totals and streaks (10 min). Try LC 1295 (20 min). Implement the ticket service in Java using SRP and discuss email failure (30 min). Trace a ticket request from client to server and back over HTTP (25 min). Record takeaways and progress (5 min).
+- **18 December recall.** Revisit Two Sum and independent reasons for change.

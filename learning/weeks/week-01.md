@@ -42,3 +42,10 @@ Sketch a sanitized ticket endpoint. Trace one success and one notification failu
 - **[LC 1920](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1920BuildArrayFromPermutation.java).** Practiced indirect indexing with `nums[nums[i]]`. Built a new array in one pass, then tried an in-place version. Decoding too early lost values needed later. Moving decoding to a second pass fixed that issue. Both methods passed the three Java 21 examples.
 - **Single Responsibility Principle.** Group behaviors that change for the same reason. Token creation and expiry belong together. Email wording changes independently. Applied the same reasoning to invoice calculations and PDF layout. Discussed how to report a saved ticket when its confirmation email fails.
 - **Next session.** Trace `[1, 3, 0, 2]` and fix the in-place case where an encoded value equals the array length. Expect `[3, 2, 1, 0]`. Recall SRP from memory, sketch the ticket service refactor and try LC 1672.
+
+### 15 December 2026
+
+- **Recall and LC 1920.** Explained why Two Sum checks before inserting. Fixed the in-place boundary bug with modulo. All three demos and the extra case `[1, 3, 0, 2]` passed.
+- **LC 1672 and LC 485.** Reset wealth for each customer, but keep a streak across iterations until a zero appears. Checking the streak instead of the input kept it at zero. After correction both exercises passed all five examples each. Both use constant extra space.
+- **Single Responsibility Principle.** Sketched the ticket service verbally. It coordinates persistence, email formatting and delivery. A failed optional email leaves the saved ticket intact. Briefly explored queues, the transactional outbox and duplicate delivery.
+- **Next recall.** On 16 December trace the modulo boundary, row totals and a final streak from memory. Try LC 1295 next. Revisit Two Sum and independent reasons for change on 18 December.

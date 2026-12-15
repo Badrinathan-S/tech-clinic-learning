@@ -21,8 +21,8 @@ public final class LC1920BuildArrayFromPermutation {
      */
     public int[] buildArrayInPlace(int[] nums) {
         for (int i = 0; i < nums.length; i++) {
-            int inner = nums[i] > nums.length ? nums[i] %  nums.length : nums[i];
-            int newValue = nums[inner] > nums.length ? nums[inner] % nums.length : nums[inner];
+            int inner = nums[i] %  nums.length;
+            int newValue = nums[inner] % nums.length;
             nums[i] = ((newValue * nums.length) + nums[i]);
         }
         for (int i=0; i<nums.length;i++){

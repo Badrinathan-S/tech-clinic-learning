@@ -10,6 +10,13 @@
 - Start revision around 1, 3, 7, 14 and 30 days and adjust to recall. Recall from memory first. Prioritize prior hints, mistakes, weak topics and communication gaps. If behind, prioritize prerequisites, reduce scope or revise dates and preserve completed work.
 - Use generalized workplace examples and keep company code, private architecture, internal URLs, customer information and credentials out of Git. When suggesting an application, explain the problem, approach, expected benefit and measurement. Use evidence for achievements and feedback. In mock interviews ask one question at a time, permit clarification, give hints only on request and provide structured feedback at the end. Label Codex assessments separately from TechClinic assessments.
 
+## Coaching for independence
+
+- Keep practice focused on the session goal. Invite a 10–15 minute independent attempt when time allows. Give requested help sooner and reduce prompting as recall improves.
+- Before offering a hint, ask the learner to dry-run a small example or predict a failure case. Ask why the approach works and what makes a loop stop. For design work, ask which class should change when a requirement changes.
+- Check understanding by asking for an explanation in the learner's own words or a fresh example. Occasionally revisit a previously hinted exercise from scratch without notes.
+- During reviews, distinguish independent reasoning from steps that needed help. Give honest, specific feedback and choose the next recall exercise from observed mistakes. Track independent explanations, edge cases and successful retries alongside completion counts.
+
 ## Learning commands
 
 | Command | Behavior |

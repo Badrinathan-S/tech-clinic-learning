@@ -68,3 +68,11 @@ Tracked about 94 active minutes through 10:51 PM IST, excluding both breaks. The
 - **HTTP recall.** Revisit `Content-Type`, `Accept` and `Location`. Explained why login can return 200 and why repeated DELETE requests can have different responses but the same intended effect.
 - **Ticket design.** TicketService coordinates validation, storage, formatting and delivery. Keep the saved ticket if confirmation fails and tell the customer both outcomes. Constructor injection supplies a dependency. It does not imply a network call.
 - **Evening plan.** Start with [TicketValidator](../../lld/src/main/java/io/github/badrinathan/techclinic/lld/solid/srp/TicketValidator.java). Finish the five classes and run the three scenarios in Main. The scaffold still has seven unfinished methods.
+
+#### Codex assessment — Day 4
+
+Preliminary overall rating of **6.5/10** based on the first few sessions. Reassess as independent work accumulates. This is an informal coaching estimate, separate from TechClinic assessments.
+
+- **Strengths.** Proposed the digit-counting approach independently, asked about optimization and explained why an email failure should leave the ticket saved.
+- **Practice priorities.** Trace loop conditions before coding, explain division and modulo precisely, and distinguish receiving an object from calling a service. Revisit HTTP headers from memory.
+- **Next session.** Before writing the validator, predict its behavior for null, blank and valid titles. Explain which class owns that decision. At the next DSA recall, redo LC 1295 without notes and explain termination for a single digit and a number ending in zero. Record which steps needed hints.

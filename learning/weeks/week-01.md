@@ -50,3 +50,21 @@ Sketch a sanitized ticket endpoint. Trace one success and one notification failu
 - **Single Responsibility Principle.** Sketched the ticket service verbally. It coordinates persistence, email formatting and delivery. A failed optional email leaves the saved ticket intact. Briefly explored queues, the transactional outbox and duplicate delivery.
 - **Next session.** 16 Dec (90 min) — Recall modulo, row totals and streaks (10 min). Try LC 1295 (20 min). Implement the ticket service in Java using SRP and discuss email failure (30 min). Trace a ticket request from client to server and back over HTTP (25 min). Record takeaways and progress (5 min).
 - **18 December recall.** Revisit Two Sum and independent reasons for change.
+
+#### Evening HLD session
+
+Tracked about 94 active minutes through 10:51 PM IST, excluding both breaks. The final recall had no timestamp.
+
+- **Client and server roles.** The ticket service receives requests from the browser and acts as a client when calling an email service. Traced a login request and a separate dashboard request.
+- **HTTP messages.** Mixed up `Content-Type` (format of this body) and `Accept` (preferred response formats). In HTTP/1.1, `201 Created` belongs on the status line alongside the version. `Location` is a header that can identify the new ticket.
+- **Methods and retries.** Matched all six ticket operations to their methods. PUT replaces a representation and PATCH applies changes. Initially assumed POST always returns 201. A login can return 200. Repeating DELETE can return 204 then 404 while the ticket remains absent, so the intended effect is unchanged.
+- **Failure scenarios explored briefly.** A queue can hold pending work. Replication copies stored changes. Acknowledging a write before the standby has it risks losing that write on failover. Queue acceptance alone cannot confirm email delivery.
+- **Next recall.** From memory, sketch a ticket POST and its response, explain both format headers and choose a status for a retry. Continue with status codes, REST, statelessness and the ticket API exercise.
+
+### 17 December 2026 — Morning
+
+- **Array recall.** For LC 1920, modulo recovers the original value and integer division retrieves the new one. Reset wealth for each customer. Update the longest streak during traversal so a shorter final streak cannot replace it.
+- **[LC 1295](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1295FindNumbersWithEvenNumberOfDigits.java).** Solved with hints on the loop condition. All five Java 21 examples passed. Each positive input has at most six digits, so the scan takes O(n) time and O(1) extra space. Checking the quotient too early misses the last digit. If zero were allowed, a do-while loop would count it once. Using `>= 0` would never terminate.
+- **HTTP recall.** Revisit `Content-Type`, `Accept` and `Location`. Explained why login can return 200 and why repeated DELETE requests can have different responses but the same intended effect.
+- **Ticket design.** TicketService coordinates validation, storage, formatting and delivery. Keep the saved ticket if confirmation fails and tell the customer both outcomes. Constructor injection supplies a dependency. It does not imply a network call.
+- **Evening plan.** Start with [TicketValidator](../../lld/src/main/java/io/github/badrinathan/techclinic/lld/solid/srp/TicketValidator.java). Finish the five classes and run the three scenarios in Main. The scaffold still has seven unfinished methods.

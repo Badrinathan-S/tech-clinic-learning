@@ -9,6 +9,13 @@ public class EmailService {
 
     /** Print the subject and body on success. Return false if the provider is unavailable. */
     public boolean send(String subject, String body) {
-        throw new UnsupportedOperationException("TODO: Simulate email delivery");
+        if(providerAvailable) {
+            System.out.println("Sending email...");
+            System.out.println("Subject: " + subject);
+            System.out.println("Body: " + body);
+            return true;
+        } 
+        System.out.println("Email provider unavailable.");
+        return false;
     }
 }

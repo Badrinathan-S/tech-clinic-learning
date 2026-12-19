@@ -76,3 +76,26 @@ Preliminary overall rating of **6.5/10** based on the first few sessions. Reasse
 - **Strengths.** Proposed the digit-counting approach independently, asked about optimization and explained why an email failure should leave the ticket saved.
 - **Practice priorities.** Trace loop conditions before coding, explain division and modulo precisely, and distinguish receiving an object from calling a service. Revisit HTTP headers from memory.
 - **Next session.** Before writing the validator, predict its behavior for null, blank and valid titles. Explain which class owns that decision. At the next DSA recall, redo LC 1295 without notes and explain termination for a single digit and a number ending in zero. Record which steps needed hints.
+
+### 18 December 2026
+
+- **Missed.** No study session. The 17 December evening plan (finish the SRP classes) carried over to 19 December.
+
+### 19 December 2026 — Evening (continued past midnight)
+
+- **Recall.** Remembered dividing by 10 and the condition `value > 0` for LC 1295. First said the loop should stop when `value >= 0`, then needed guidance to trace the counter and to see why do-while matters only for 0. Explained Two Sum's check-before-insert ordering with `[3, 3]` without hints. Gave a fresh SRP example (`CarEngine` and `CarDoor`) with one change scenario for each. Explained `Content-Type` and `Accept` correctly, but treated `Location` as the request path. After an explanation, answered `Location: /api/users/42` correctly.
+- **[SRP ticket service](../../lld/src/main/java/io/github/badrinathan/techclinic/lld/solid/srp/TicketService.java).** Asked about null and blank titles before coding, then implemented all seven methods. All three `Main` scenarios passed with Java 21. Saving before sending keeps ticket 102 stored when the email fails. The first draft of the approach skipped the save step and the failure message, and the first run left the ticket ID out of the customer message. Argued that ID uniqueness belongs to whatever generates IDs, not the repository. `put` silently overwrites a duplicate key. Explained `||` short-circuiting the wrong way round at first: `title == null` is true, so `isBlank()` is skipped. Named the single class to change for four new requirements.
+- **[LC 121](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC121BestTimeToBuyAndSellStock.java).** The first idea (buy at the overall minimum) failed on `[2, 4, 1]`, which you found yourself in a dry run. With guided questions, reached "if you sell today, buy at the lowest earlier price" and tracking the lowest price and best profit rather than the highest price. All six examples passed. O(n) time and O(1) space.
+- **[Ticket API](../../hld/fundamentals/http-rest/ticket-api.md).** Chose the correct methods (POST, GET, PATCH). Learned plural collection paths and "path" versus the `Location` header. In the create response, put `GET api/tickets/101` where `Location` belongs and returned `{"message": "success"}` instead of the created ticket. Mixed up 400 and 422 (malformed versus invalid values) and returned 200 for a missing ticket instead of 404. A fresh check of three cases was then answered correctly. Statelessness: identity is sent on every request, as a token in the `Authorization` header, not credentials in the body. 401 versus 403 answered correctly without hints.
+- **Environment.** The default `java` is 17. Demos ran with the installed Corretto 21. `mvnw` is missing from the repository even though setup and VS Code tasks expect it.
+- **Revisit around 22 December.** Loop stop conditions, `Location` versus path, 400 versus 422 versus 404, and `||`/`&&` short-circuiting. Redo LC 121 without notes around 22–23 December.
+- **Next session (20 December).** LC 66 (optional), draw the request lifecycle from memory, explain where an array traversal goes out of bounds, the workplace application, and the Week 1 recap.
+- **Pending tracker update.** Google Sheets hasn't been updated for 18–19 December yet, because there was no access in this session. Add these rows:
+  - **Daily Log:** 18 December missed. 19 December needs the minutes by DSA, LLD, HLD and revision, which weren't recorded.
+  - **DSA Problems:** LC 121.
+  - **LLD Tracker:** SRP done.
+  - **HLD Tracker:** HTTP and REST in progress, ticket API exercise done.
+  - **Revision:** the items above, due 22 December.
+  - **Mistakes:** `Location` versus path, 400 versus 422, 200 versus 404 for a missing resource, LC 121 overall minimum, `||` short-circuiting.
+
+  Remove this bullet once the Sheet is updated.

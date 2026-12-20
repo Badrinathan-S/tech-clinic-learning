@@ -2,6 +2,8 @@
 
 **Planned dates** 14–20 December 2026.
 
+**Completed 21 December 2026** after the evening session continued past midnight. [Week 1 assessment and recall plan](#week-1-assessment).
+
 ## DSA
 
 Practice indexing, traversal, reading and updating elements, linear searching, and aggregation. For each problem, explain the input and output, dry-run an example, then state time and auxiliary space complexity. Consider applicable boundaries such as a single element, repeated values, all zeros, and empty input if the constraints permit it.
@@ -104,3 +106,47 @@ Preliminary overall rating of **6.5/10** based on the first few sessions. Reasse
 - **[HTTP lifecycle](../../hld/fundamentals/http-rest/ticket-api.md).** Recalled DNS and TCP, then learned TLS identity checks, key agreement and symmetric encryption. Mixed up the collection and item in `Location`, then correctly identified `/api/orders/789`. Redraw the lifecycle without prompts.
 - **[SRP](../../lld/notes/solid/srp.md).** Distinguished identity, permissions and input checks. After clarification, placed the monthly quota decision in the service before saving. Storage belongs to the repository.
 - **Resume at 23:00 IST on 20 December.** Decide how to respond when a ticket saves but email fails. Cover customer impact, recovery and measurement, then complete the Week 1 assessment. Actual study minutes were not supplied.
+
+#### 20–21 December 2026 — Session resumed and Week 1 completed
+
+All three topics and both design exercises are complete. The seven solved problems include Two Sum. LC 66 remains attempted because Codex supplied the working solution. The assessment was verbal. No new coding attempts or study minutes were inferred.
+
+##### Workplace application
+
+If a ticket saves but email fails, confirm creation, show the ticket ID and tell the customer that confirmation failed. The customer can refer to the existing ticket without submitting another one.
+
+- **Independent proposal.** Persist delivery state, poll pending records periodically and record a reason when the business retry policy ends further attempts.
+- **With coaching.** A scheduled job can poll the database. A queue carries messages for a worker. Distinguish pending, sent and permanently failed deliveries. Duplicate delivery after a crash remains an optional later exercise.
+- **Measurement.** Identified observability independently. Codex supplied the metrics. Compare the percentage of confirmations delivered within a fixed window, time to delivery and missing-email complaints per 1,000 tickets before and after retries. Track ticket creation latency separately. This was a design discussion. No production change or measured improvement was reported.
+
+## Week 1 assessment
+
+**Codex coaching score 8.3/10** on 20–21 December 2026. The seven ratings total 58/70, rounded to one decimal on a ten-point scale. The Day 4 estimate was 6.5/10. The exercises and assistance differed, so use the evidence below for future comparisons. Neither rating is a TechClinic assessment.
+
+| Area | Score | Evidence and assistance |
+|---|---:|---|
+| Q1 · Array maximum | 9/10 | Started at zero. After an all-negative example, requested constraints and independently refined the answer to start at the first element and scan from index 1. Correct O(n) time and O(1) space. |
+| Q2 · Two Sum | 9/10 | Independently explained lookup before insertion and traced two threes to distinct indices. Returned indices for a boolean question. Say “one pass over n elements” with average O(n) time and O(n) space. |
+| Q3 · Stock profit | 8/10 | Recalled the running minimum and traced the best profit to 5. Initially subtracted the best profit. Corrected the expression to today's price minus the lowest earlier price after the mismatch was flagged. |
+| Q4 · Single Responsibility | 9/10 | Separated calculation, storage, PDF generation and email. Clarified that InvoiceService holds references to its dependencies. Independently explained that a change in workflow order changes the coordinator. |
+| Q5 · Client and server | 8/10 | Recalled DNS, TCP, TLS and a possible server path. Named certificate and hostname checks. Corrected handshake terminology with help. TCP provides ordered bytes. A load balancer, gateway and database are optional. |
+| Q6–8 · HTTP and REST | 7/10 | See the three response checks below. |
+| Workplace application | 8/10 | Proposed persistent state, polling and failure reasons. Needed teaching on which measurements show customer impact. |
+
+### HTTP response checks
+
+1. **Q6.** Independently chose POST, the collection path, JSON headers, request body and 201 Created. Recalled `Location` when asked. Substituted a notification message for the resource. Codex supplied `{"id":101,"title":"Unable to login"}`. Retry with a different resource and include the response content type.
+2. **Q7.** Correctly chose 400 for malformed JSON, 404 for missing tickets, 401 for missing authentication and 403 for insufficient permission. Recalled this API's 422 convention for a blank title after a prompt.
+3. **Q8.** Recognized PUT and DELETE and explained why repeated creation can duplicate tickets. Initially excluded GET because it makes zero changes. After teaching, explained why DELETE can return 204 then 404 while leaving the resource absent. Compare the intended effect of one request with repeated requests.
+
+### Recall plan
+
+| December 2026 | Retry without notes |
+|---|---|
+| 21 | Encode a fresh LC 1920 example. Trace LC 66 on 929 and 99 and explain when carry stops. |
+| 22 | Draw HTTPS from DNS through the response. Explain SYN, SYN-ACK, ACK and TLS. Recreate a 201 response, classify 400 versus 422 and explain GET and DELETE. Trace digit counting and Java short-circuiting. |
+| 23 | Redo stock profit, an all-negative maximum and a final streak of ones. |
+| 27 | Revisit Two Sum, row totals and the ticket recovery design. Choose a customer metric and explain how to calculate it. |
+| 28 | Apply SRP to a new workflow and name which class changes for each requirement. |
+
+**Week 2 readiness.** Proceed with in-place arrays and sorting, Open/Closed and vertical versus horizontal scaling. For the next assessment, give constraints upfront, allow concise answers and record independent answers, prompted corrections and supplied solutions separately. Compare the first attempt on a fresh example with the mistakes above.

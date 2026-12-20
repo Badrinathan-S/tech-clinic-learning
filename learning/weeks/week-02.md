@@ -1,0 +1,57 @@
+# Week 2 — In-place arrays, Open/Closed and scaling
+
+**21–27 December 2026 · Planned** · [Roadmap](../../ROADMAP.md) · [Week 1 assessment](week-01.md#week-1-assessment)
+
+Start with recall from memory. Use roughly 6 hours for arrays, 3 each for LLD and HLD and 30 minutes for revision. Adjust the order and duration to actual progress. If time is short, prioritize due recall and the current exercise before starting another.
+
+## Arrays
+
+An in-place operation changes the supplied array. Check each problem's output contract first. LC 977 asks for a result array. For each problem, state constraints, predict an edge case and try independently for 10–15 minutes. Explain what stays true during each iteration, why the loop ends and the time and extra space required.
+
+| Problem | Difficulty | Self-check |
+|---|---|---|
+| [LC 27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Explain the returned length. Try removing every element. |
+| [LC 26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Check a single element and repeated values. |
+| [LC 283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Preserve the order of nonzero values. Try trailing zeros. |
+| [LC 88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Respect the valid lengths. Try an empty second input. |
+| [LC 977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Explain how negatives affect order. Count output storage separately. |
+| [LC 189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Check zero rotations and a rotation larger than the array. |
+| [LC 75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Try a missing color. Explain why the loop terminates. |
+
+Trace bubble, selection and insertion sort on `[4, 2, 4, 1]`. Mark the two fours so you can see if their relative order changes. Compare passes, comparisons, writes and extra space. Repeat with sorted input.
+
+## Flexible daily plan
+
+| December | Recall and practice |
+|---|---|
+| 21 | Recall LC 1920 and LC 66. Attempt LC 27. Preview HTTPS, Open/Closed and scaling. |
+| 22 | Recall HTTPS, 201 JSON, status codes, idempotency, LC 1295 and short-circuiting. Attempt LC 26. Trace bubble sort. |
+| 23 | Recall LC 121, all-negative maximum and LC 485. Attempt LC 283. Identify what changes for SMS. |
+| 24 | Attempt LC 88. Trace selection sort. Compare scaling one server up with adding servers. |
+| 25 | Attempt LC 977. Trace insertion sort. Sketch notification responsibilities. |
+| 26 | Attempt LC 189. Practice adding a channel and handling failure. Draw both scaling options. |
+| 27 | Recall Two Sum, LC 1672 and ticket retries. Attempt LC 75. Compare sorts, choose a scaling metric and assess Week 2. |
+
+For [Week 1 recall](week-01.md#recall-plan), try LC 66 on 929 and 99 and use a fresh permutation for LC 1920. On 22 December, recreate a ticket response and explain GET and repeated DELETE. Carry the invoice SRP retry into 28 December.
+
+## LLD — Open/Closed Principle
+
+Practice adding behavior while keeping working behavior stable. Start from the [Week 1 ticket service](../../lld/src/main/java/io/github/badrinathan/techclinic/lld/solid/srp/TicketService.java). Sketch a separate design for adding SMS alongside email. Which classes should change? Keep the existing email behavior and preserve the saved ticket if delivery fails. Walk through success, delivery failure and a request for a third channel. Explain what this flexibility costs.
+
+## HLD — Vertical vs horizontal scaling
+
+A ticket service slows down during peak traffic. Compare a larger server with several servers. Sketch both request paths in Mermaid. Identify what happens if a server fails, where ticket data lives, and what evidence would point to the database as the bottleneck. Explain the cost and availability trade-offs before choosing.
+
+## Workplace application and assessment
+
+Propose a way to reduce peak ticket creation delays. State the expected benefit and compare response time, failed requests and cost under the same workload. Keep predictions separate from measured outcomes.
+
+At review, dry-run a fresh array, explain a channel change and defend a scaling choice. Compare with Week 1 on output contracts, edge cases and precise explanations. Record independent answers, prompts and successful retries separately.
+
+## Session notes
+
+### 21 December 2026 — Planning
+
+Scheduled seven array problems, three sorting walkthroughs, the notification exercise, scaling comparison and pending recall. The assessment after midnight belongs to Week 1. No Week 2 attempts or study time recorded during planning. Start with LC 1920 and LC 66, then LC 27.
+
+Recorded [coaching preferences](../../AGENTS.md#coaching-for-independence) in the project and the tracker’s Dashboard guide note. For the first array exercise, state constraints and the return contract before asking for a concise approach.

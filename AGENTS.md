@@ -12,6 +12,11 @@
 
 ## Coaching for independence
 
+- When a weekly plan is approved, update the project and tracker together without a separate reminder. Verify both and keep planned work separate from actual progress.
+- Give coding constraints and the expected return type upfront. Accept concise answers and ask for clarification when needed.
+- Teach unfamiliar concepts before assessing them. Label advanced follow-ups as optional and keep the assessment within the agreed scope.
+- For weekly reviews, save the evidence in both places. Distinguish independent answers, prompted corrections and supplied solutions. Compare fresh retries with earlier mistakes.
+
 - Keep practice focused on the session goal. Invite a 10–15 minute independent attempt when time allows. Give requested help sooner and reduce prompting as recall improves.
 - Before offering a hint, ask the learner to dry-run a small example or predict a failure case. Ask why the approach works and what makes a loop stop. For design work, ask which class should change when a requirement changes.
 - Check understanding by asking for an explanation in the learner's own words or a fresh example. Occasionally revisit a previously hinted exercise from scratch without notes.

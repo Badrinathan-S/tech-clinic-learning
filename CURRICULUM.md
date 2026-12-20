@@ -1,5 +1,7 @@
 # Curriculum mapping
 
+21 December 2026 · [Week 2 practice plan](learning/weeks/week-02.md) follows the personal roadmap. The seven linked LeetCode exercises and sorting walkthroughs are Codex selections approved by the learner. The notification and scaling exercises match the tracker. Official TechClinic alignment remains unverified.
+
 TechClinic is the primary reference. The public home page did not expose a verifiable detailed curriculum during setup. These topics come from the personal baseline. Add verified references as course material or public topic lists become available. Record source links and verification per topic, and write notes in your own words.
 
 | Category | Topic | Source | Reference URL | Verification | Roadmap week |

@@ -90,12 +90,17 @@ Preliminary overall rating of **6.5/10** based on the first few sessions. Reasse
 - **Environment.** The default `java` is 17. Demos ran with the installed Corretto 21. `mvnw` is missing from the repository even though setup and VS Code tasks expect it.
 - **Revisit around 22 December.** Loop stop conditions, `Location` versus path, 400 versus 422 versus 404, and `||`/`&&` short-circuiting. Redo LC 121 without notes around 22–23 December.
 - **Next session (20 December).** LC 66 (optional), draw the request lifecycle from memory, explain where an array traversal goes out of bounds, the workplace application, and the Week 1 recap.
-- **Pending tracker update.** Google Sheets hasn't been updated for 18–19 December yet, because there was no access in this session. Add these rows:
-  - **Daily Log:** 18 December missed. 19 December needs the minutes by DSA, LLD, HLD and revision, which weren't recorded.
-  - **DSA Problems:** LC 121.
-  - **LLD Tracker:** SRP done.
-  - **HLD Tracker:** HTTP and REST in progress, ticket API exercise done.
-  - **Revision:** the items above, due 22 December.
-  - **Mistakes:** `Location` versus path, 400 versus 422, 200 versus 404 for a missing resource, LC 121 overall minimum, `||` short-circuiting.
 
-  Remove this bullet once the Sheet is updated.
+### 20 December 2026 — Week 1 in progress
+
+- **Tracker check.** Verified the 18–19 December log, LC 121, design exercises, five mistakes and four reviews due 22 December. Study minutes for 19 December remain blank because they were not recorded.
+- **Progress.** Seven array problems are solved, including Two Sum. SRP and the ticket API exercise are complete. Arrays and HTTP/REST remain in progress.
+- **Remaining work.** Recall LC 1920, LC 485 and LC 1672, then attempt LC 66 (Plus One). Explain array bounds, draw the HTTP request lifecycle from memory, and finish the workplace application and Week 1 recap.
+
+#### Session update · Paused until 11 PM IST
+
+- **DSA recall.** Independently explained bounds, empty arrays and LC 1672. LC 485 needed a prompt about a final streak. LC 1920 needed guidance on retaining the original as the remainder. Retry without notes on 21 December.
+- **LC 66.** Fixed the loop direction. Carry handling still failed all five examples. The requested Codex solution passed all five in Java 21. Retry the carry stop on `[9,2,9]` independently.
+- **[HTTP lifecycle](../../hld/fundamentals/http-rest/ticket-api.md).** Recalled DNS and TCP, then learned TLS identity checks, key agreement and symmetric encryption. Mixed up the collection and item in `Location`, then correctly identified `/api/orders/789`. Redraw the lifecycle without prompts.
+- **[SRP](../../lld/notes/solid/srp.md).** Distinguished identity, permissions and input checks. After clarification, placed the monthly quota decision in the service before saving. Storage belongs to the repository.
+- **Resume at 23:00 IST on 20 December.** Decide how to respond when a ticket saves but email fails. Cover customer impact, recovery and measurement, then complete the Week 1 assessment. Actual study minutes were not supplied.

@@ -100,3 +100,7 @@ TechClinic is the primary reference. The public home page did not expose a verif
 [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) is Week 1 arrays practice. The problem statement and constraints were verified against LeetCode. TechClinic alignment is unverified.
 
 Two Sum is supplemental arrays practice requested by the learner. The Java 21 scaffold demo was run with three examples. TechClinic alignment is unverified.
+
+[LC 66 — Plus One](https://leetcode.com/problems/plus-one/) is optional Week 1 arrays practice. The Codex-provided solution passed all five demo examples in Java 21 source mode. TechClinic alignment is unverified.
+
+20 December 2026 · Week 1 guided discussion. [HTTP lifecycle](hld/fundamentals/http-rest/ticket-api.md) extends the ticket API exercise. [SRP responsibilities](lld/notes/solid/srp.md) were checked against the Java demo. Monthly quotas are a proposed extension. TechClinic alignment is unverified.

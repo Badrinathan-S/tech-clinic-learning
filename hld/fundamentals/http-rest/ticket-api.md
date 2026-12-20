@@ -50,6 +50,21 @@ Location: /api/tickets/101
 
 ## Request flow
 
+### From a click to a saved ticket · 20 December 2026
+
+Assume a fresh HTTPS connection using HTTP/1.1 or HTTP/2 over TCP. A browser can reuse an existing connection or a cached DNS answer. HTTP/3 uses QUIC.
+
+1. **Find the destination.** The browser uses DNS to resolve the host name to an IP address. The path `/api/tickets` tells the HTTP server which resource to handle. DNS never looks up the path.
+2. **Connect.** TCP uses SYN, SYN-ACK and ACK to establish the connection. If bytes are missing, TCP can buffer later bytes while the sender retransmits. The application receives bytes in order. A TCP acknowledgement alone says nothing about a database save.
+3. **Establish trust.** In a typical certificate-based TLS handshake, the browser checks the host name, validity period and chain to a trusted root. The server proves it holds the matching private key by signing handshake data. Copying the certificate alone is insufficient. Key agreement lets both ends derive shared secrets. Symmetric keys then protect HTTP data against reading and tampering in transit.
+4. **Send the request.** The browser sends the POST above. A load balancer may terminate TLS and route the request. A gateway or the application can verify the token. The exact placement depends on deployment.
+5. **Decide and save.** Authenticate the caller, check permission, validate the input and apply business rules. For example, if a plan allows ten tickets per month and ten already exist, reject the eleventh before saving. The quota is a design example. See the [SRP responsibilities](../../../lld/notes/solid/srp.md).
+6. **Update the screen.** After a successful save, use the created ticket in the response to show its ID and status. A confirmation email has its own outcome.
+
+**Recall check.** For `POST /api/orders` creating order 789, the response is `201 Created` with `Location: /api/orders/789`. Keep the resource name from the request and identify the new item. For the ticket exercise, return the stored title. A success message belongs in the UI.
+
+### Application and database
+
 ```mermaid
 sequenceDiagram
     participant C as Client
@@ -57,11 +72,14 @@ sequenceDiagram
     participant DB as Ticket store
     C->>S: POST /api/tickets (Authorization, JSON title)
     S->>S: Authenticate token (401 if missing or expired)
+    S->>S: Check permission to create tickets
     S->>S: Parse JSON (400 if malformed)
     S->>S: Validate title (400/422 if blank)
+    S->>S: Apply any plan limits before saving
     S->>DB: Save ticket
     DB-->>S: id = 101
     S-->>C: 201 Created, Location: /api/tickets/101, ticket JSON
+    C->>C: Display ticket ID and status
 ```
 
 ## Failure handling and security

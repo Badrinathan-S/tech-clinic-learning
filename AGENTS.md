@@ -15,6 +15,8 @@
 - When a weekly plan is approved, update the project and tracker together without a separate reminder. Verify both and keep planned work separate from actual progress.
 - Give coding constraints and the expected return type upfront. Accept concise answers and ask for clarification when needed.
 - Teach unfamiliar concepts before assessing them. Label advanced follow-ups as optional and keep the assessment within the agreed scope.
+  - Treat forgotten material as a normal part of learning. When recall stalls, acknowledge what the learner understood and revisit the missing step without judgment. Switch to a small worked example or visual dry run if the explanation did not land.
+  - Give the learner room to think independently. Avoid repeated variations of the same question. Move on once understanding is clear, revisit difficult points later and adjust the pace and challenge based on feedback and progress.
 - For weekly reviews, save the evidence in both places. Distinguish independent answers, prompted corrections and supplied solutions. Compare fresh retries with earlier mistakes.
 
 - Keep practice focused on the session goal. Invite a 10–15 minute independent attempt when time allows. Give requested help sooner and reduce prompting as recall improves.

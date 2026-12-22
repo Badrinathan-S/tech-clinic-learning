@@ -1,4 +1,4 @@
-package io.github.badrinathan.techclinic.dsa.arrays;
+package io.github.badrinathan.techclinic.dsa.arrays.basics;
 
 import java.util.Arrays;
 import java.util.HashMap;

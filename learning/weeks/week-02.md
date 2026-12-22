@@ -1,6 +1,6 @@
 # Week 2 — In-place arrays, Open/Closed and scaling
 
-**21–27 December 2026 · Planned** · [Roadmap](../../ROADMAP.md) · [Week 1 assessment](week-01.md#week-1-assessment)
+**21–27 December 2026 · In progress** · [Roadmap](../../ROADMAP.md) · [Week 1 assessment](week-01.md#week-1-assessment)
 
 Start with recall from memory. Use roughly 6 hours for arrays, 3 each for LLD and HLD and 30 minutes for revision. Adjust the order and duration to actual progress. If time is short, prioritize due recall and the current exercise before starting another.
 
@@ -55,3 +55,25 @@ At review, dry-run a fresh array, explain a channel change and defend a scaling 
 Scheduled seven array problems, three sorting walkthroughs, the notification exercise, scaling comparison and pending recall. The assessment after midnight belongs to Week 1. No Week 2 attempts or study time recorded during planning. Start with LC 1920 and LC 66, then LC 27.
 
 Recorded [coaching preferences](../../AGENTS.md#coaching-for-independence) in the project and the tracker’s Dashboard guide note. For the first array exercise, state constraints and the return contract before asking for a concise approach.
+
+### 22 December 2026 — In-place arrays and recall
+
+**Codex review.** Both Java implementations passed five examples each. Each scans the input once in O(n) time with O(1) extra space. The caller reads the first `k` positions of the original array. Leftover values beyond that prefix are irrelevant.
+
+| Exercise | What happened | Meaning of `write` |
+|---|---|---|
+| [LC 27](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/inplace/LC27RemoveElement.java) | Proposed a separate array. Implemented the in-place version after a guided trace. | Next free slot. Copy, advance, then return the final count. At each copy, `write <= read` protects unread values. |
+| [LC 26](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/inplace/LC26RemoveDuplicates.java) | Independently adapted the technique, traced duplicates and implemented it. Recognized the unsorted counterexample. | Last unique index. Sorted input groups duplicates. Advance before copying a new value. The count is `write + 1`. |
+
+**Recall from Week 1**
+
+- LC 1920. Recalled the encoding and traced two iterations independently. Needed help explaining division. For `new * n + old`, the constraint `0 <= old < n` makes the quotient the new value and the remainder the old one.
+- LC 66. Initially missed the digit absorbing the carry and the O(1) best case. Correctly retried `[1, 8, 9, 9, 9]` in four visits. Allocate only if carry survives the entire traversal.
+- LC 1295. Recalled division by ten. Corrected the loop to `value > 0` after a trace. Codex explained why at most six divisions per number gives O(n) for this input bound.
+- Java. Explained why a true left operand skips the right side of `||`. Repeatedly predicted that `&&` evaluates both sides. Retry with a fresh example where the left side is false.
+- HTTP. Recalled 201 and repeated DELETE. Identified GET after a prompt and predicted three tickets for three ordinary POSTs. Needed help returning the created ticket with its ID, original title, Location and Content-Type. Retry malformed JSON (400) and this API’s blank-title rule (422).
+- HTTPS. Recalled DNS, TCP, TLS and hostname checks. Codex clarified the handshake, confidentiality and integrity. Include the response path on the next trace.
+
+**Resume here.** Codex demonstrated Bubble Sort pass one on `[5, 3, 8, 2]`. Predict pass two from `[3, 5, 2, 8]` before checking notes. The marked-fours trace and the Open/Closed and scaling introductions remain pending.
+
+**Recall plan.** On 23 December, prioritize short-circuiting, the 201 response and digit counting alongside existing recall. On 25 December, retry LC 27 from scratch, explain the different return values in LC 26 and LC 27, and revisit LC 1920, LC 66 and HTTPS. Use a small example first and move on after a successful explanation.

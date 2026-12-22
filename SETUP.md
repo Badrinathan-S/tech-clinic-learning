@@ -59,12 +59,12 @@ If Run and Debug are missing, confirm extension activation and project import, t
 
 The VS Code Extension Pack for Java (`vscjava.vscode-java-pack`) was installed locally. It includes Language Support for Java by Red Hat and Debugger for Java, which provide Java project support and the **Run | Debug** controls above `main`. Java 21 was already available.
 
-Open the repository root in VS Code. If the controls are missing after installation, run **Developer: Reload Window** from the Command Palette and wait for Java project import. Open [LC1TwoSum.java](dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1TwoSum.java) and select **Run** above `main`.
+Open the repository root in VS Code. If the controls are missing after installation, run **Developer: Reload Window** from the Command Palette and wait for Java project import. Open [LC1TwoSum.java](dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/basics/LC1TwoSum.java) and select **Run** above `main`.
 
 You can also run the demo directly from the repository root with Java 21:
 
 ```text
-java dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/LC1TwoSum.java
+java dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/basics/LC1TwoSum.java
 ```
 
 The demo prints three sample cases and reports that `twoSum` is unfinished.

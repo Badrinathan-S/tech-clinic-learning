@@ -77,3 +77,17 @@ Recorded [coaching preferences](../../AGENTS.md#coaching-for-independence) in th
 **Resume here.** Codex demonstrated Bubble Sort pass one on `[5, 3, 8, 2]`. Predict pass two from `[3, 5, 2, 8]` before checking notes. The marked-fours trace and the Open/Closed and scaling introductions remain pending.
 
 **Recall plan.** On 23 December, prioritize short-circuiting, the 201 response and digit counting alongside existing recall. On 25 December, retry LC 27 from scratch, explain the different return values in LC 26 and LC 27, and revisit LC 1920, LC 66 and HTTPS. Use a small example first and move on after a successful explanation.
+
+### 23 December 2026 — Move Zeroes and recall
+
+**[LC 283](../../dsa/src/main/java/io/github/badrinathan/techclinic/dsa/arrays/inplace/LC283MoveZeroes.java) · Codex review.** Proposed swapping independently. Starting `read` at 1 skipped the leading value in `[1, 0, 2, 0, 3]`. After a counterexample and a prompt about a value already in place, started both pointers at 0 and advanced both for each nonzero. Correctly traced the first two swaps and implemented the method. All six examples passed before and after moving `read++` out of the branches.
+
+The first `write` positions contain the nonzero values seen so far in their original order. Any gap between `write` and `read` contains zeroes. Swapping the next nonzero into that gap moves a zero back. Every iteration advances `read`, giving O(n) time and O(1) extra space. LC 283 checks the whole array, including trailing zeroes.
+
+**Recall**
+
+- Independently explained why a false left operand skips the permission check in Java `&&`. This corrected yesterday’s prediction.
+- Independently recalled 201, both header names, the created ticket fields and the API’s 400/422 distinction. Codex corrected the Location path to `/tickets/205` and added the missing JSON comma.
+- Counted four divisions for 1000. Codex supplied `value > 0`. Chose the first element for an all-negative array but called the target a minimum. Recalled the final streak of three in LC 485 and when to update the maximum.
+
+**Next session.** LC 121 remains due. On 24 December, retry LC 283 without notes, write a fresh 201 response and explain the digit loop condition. Recheck Java short-circuiting, maximum initialization and LC 485 on 26 December. Bubble Sort pass two, Open/Closed with SMS and the scaling introduction remain pending.

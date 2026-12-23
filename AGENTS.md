@@ -60,3 +60,7 @@
 | ADD MODULE | Evaluate and add a module when needed. |
 
 Equivalent natural-language requests work too.
+
+## Study notebook
+
+At session close, refresh the relevant week in `learning/NOTES.md` and the existing Google Docs study notebook referenced in `.local/tracker.md`. Use the learner's examples, mistakes and corrections across DSA, LLD and HLD. Preserve previous lessons and distinguish previews from studied material. Verify both copies and report any sync gap. Keep private links out of Git.

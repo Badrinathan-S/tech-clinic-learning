@@ -4,6 +4,8 @@ An independent personal engineering learning repository with no official affilia
 
 Use Java 21, Maven, VS Code, Git, Markdown and Mermaid. [TechClinic](https://www.techclinic.io/home) is the primary reference. Use official Java documentation, LeetCode and other reliable resources as needed.
 
+[Read the engineering notebook](learning/NOTES.md) · Weekly DSA, LLD and HLD notes and roadmap previews.
+
 ## Structure
 
 - [DSA](dsa/README.md) contains problem implementations and notes.

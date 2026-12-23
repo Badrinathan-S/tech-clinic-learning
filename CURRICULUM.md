@@ -106,3 +106,7 @@ Two Sum is supplemental arrays practice requested by the learner. The Java 21 sc
 [LC 66 — Plus One](https://leetcode.com/problems/plus-one/) is optional Week 1 arrays practice. The Codex-provided solution passed all five demo examples in Java 21 source mode. TechClinic alignment is unverified.
 
 20 December 2026 · Week 1 guided discussion. [HTTP lifecycle](hld/fundamentals/http-rest/ticket-api.md) extends the ticket API exercise. [SRP responsibilities](lld/notes/solid/srp.md) were checked against the Java demo. Monthly quotas are a proposed extension. TechClinic alignment is unverified.
+
+24 December 2026 · [Scaling recall](hld/fundamentals/scaling/recall.md) draws on the Week 2 guided discussion and matches the personal scaling exercise. Scenario figures are illustrative. Official TechClinic alignment remains unverified.
+
+24 December 2026 · [Engineering notebook](learning/NOTES.md) summarizes Weeks 1–2 from the session notes, Java exercises and guided discussions. Week 3–30 previews are Codex introductions checked against ROADMAP.md for topic order. They are separate from progress records. Official TechClinic alignment remains unverified.

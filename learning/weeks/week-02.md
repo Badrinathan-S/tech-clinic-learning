@@ -40,6 +40,8 @@ Practice adding behavior while keeping working behavior stable. Start from the [
 
 ## HLD — Vertical vs horizontal scaling
 
+[Five-minute scaling recall](../../hld/fundamentals/scaling/recall.md) · Answer from memory before opening each explanation.
+
 A ticket service slows down during peak traffic. Compare a larger server with several servers. Sketch both request paths in Mermaid. Identify what happens if a server fails, where ticket data lives, and what evidence would point to the database as the bottleneck. Explain the cost and availability trade-offs before choosing.
 
 ## Workplace application and assessment
@@ -91,3 +93,13 @@ The first `write` positions contain the nonzero values seen so far in their orig
 - Counted four divisions for 1000. Codex supplied `value > 0`. Chose the first element for an all-negative array but called the target a minimum. Recalled the final streak of three in LC 485 and when to update the maximum.
 
 **Next session.** LC 121 remains due. On 24 December, retry LC 283 without notes, write a fresh 201 response and explain the digit loop condition. Recheck Java short-circuiting, maximum initialization and LC 485 on 26 December. Bubble Sort pass two, Open/Closed with SMS and the scaling introduction remain pending.
+
+#### Continued 23–24 December 2026 · Stock profit, Open/Closed and scaling
+
+**Codex review.** LC 121 oral retry completed. Independently recalled the running minimum, correct subtraction and final-day counterexample. This corrects the Week 1 subtraction mistake. No new Java run.
+
+**LLD.** Independently proposed subclasses with an abstract send method. After a factory and registry demonstration, applied registration to payments and suggested a clear unsupported-method error. Codex explained that a missing HashMap key returns null and corrected the interface signature. Retry the declaration from memory. SRP separates reasons to change. OCP keeps the sending workflow stable when adding another channel. The Java exercise is still open.
+
+**HLD.** Identified both scaling directions, single-server failure, hardware limits and a likely database bottleneck. Suggested indexing after a full scan was described. Shared sessions and the cost trade-off needed guidance. A valid shared session can survive an application server crash. Draw both designs and compare latency, failures and cost using the same load this weekend.
+
+**Resume on 24 December.** Retry LC 283, the 201 response, digit loop and notification contract. Keep DSA practice last. Resume Bubble Sort pass two, LC 88 and selection sort as time allows. [Study notebook](../NOTES.md)
